@@ -1,7 +1,15 @@
 {
   "R": {
     "Version": "4.6.0",
-    "Repositories": [
+      "Repositories": [
+      {
+        "Name": "r-lidar",
+        "URL": "https://r-lidar.r-universe.dev"
+      },
+      {
+        "Name": "RSPM",
+        "URL": "https://packagemanager.posit.co/cran/latest"
+      },
       {
         "Name": "CRAN",
         "URL": "https://packagemanager.posit.co/cran/latest"
@@ -1177,7 +1185,8 @@
     "lasR": {
       "Package": "lasR",
       "Version": "0.21.0",
-      "Source": "GitHub",
+      "Source": "Repository",
+      "Repository": "r-lidar",
       "Type": "Package",
       "Title": "Fast and Pipeable Airborne LiDAR Data Tools",
       "Authors@R": "c( person(\"Jean-Romain\", \"Roussel\", email = \"info@r-lidar.com\", role = c(\"aut\", \"cre\", \"cph\")), person(\"Alexey\", \"Grigoryev\", email = \"agrigoriev@gmail.com\", role = \"ctb\"), person(\"Martin\", \"Isenburg\", email = \"\", role = \"cph\", comment = \"Is the author of the included LASlib and LASzip libraries\"), person(\"Benoît\", \"St-Onge\", email = \"\", role = \"cph\", comment = \"Is the author of the included 'chm_prep' function\"), person(\"Niels\", \"Lohmann\", email = \"\", role = \"cph\", comment = \"Is the author of the included json parser\"), person(\"Volodymyr\", \"Bilonenko\", email = \"\", role = \"cph\", comment = \"Is the author of the included delaunator triangulation\"), person(\"State Key Laboratory of Remote Sensing Science, Institute of Remote Sensing Science and Engineering, Beijing Normal University\", \"\", email = \"\", role = \"cph\", comment = \"Is the copyright holder of the included CSF\"), person(\"Authors of\", \"Eigen\", role = \"cph\", comment = \"Authorship and copyright in included Eigen library as detailed in inst/COPYRIGHTS\"), person(\"Marius\", \"Muja\", email = \"mariusm@cs.ubc.ca\", role = \"cph\", comment = \"Is an author of the included nanoflann library\"), person(\"David G.\", \"Lowe\", email = \"lowe@cs.ubc.ca\", role = \"cph\", comment = \"Is an author of the included nanoflann library\"), person(\"Jose L.\", \"Blanco\", email = \"joseluisblancoc@gmail.com\", role = \"cph\", comment = \"Is an author of the included nanoflann library\"), person(\"Heinich\", \"Porro\", email = \"\", role = \"cph\", comment = \"Is the original author of the included incremental delaunay library\"))",
@@ -1212,13 +1221,7 @@
       "Config/testthat/edition": "3",
       "VignetteBuilder": "knitr",
       "Collate": "'stages.R' 'deprecated.R' 'doc.R' 'filters.R' 'internals.R' 'json.R' 'openmp.R' 'pipeline_tools.R' 'pipelines.R' 'processor.R' 'tempfile.R' 'ui_tools.R' 'xptr.R' 'zzz.R'",
-      "RemoteType": "github",
-      "RemoteHost": "api.github.com",
-      "RemoteRepo": "lasR",
-      "RemoteUsername": "r-lidar",
-      "RemotePkgRef": "r-lidar/lasR",
       "RemoteRef": "HEAD",
-      "RemoteSha": "d2b3172ad43cc677aabdd40d514bc91e6865c64b",
       "NeedsCompilation": "yes",
       "Author": "Jean-Romain Roussel [aut, cre, cph], Alexey Grigoryev [ctb], Martin Isenburg [cph] (Is the author of the included LASlib and LASzip libraries), Benoît St-Onge [cph] (Is the author of the included 'chm_prep' function), Niels Lohmann [cph] (Is the author of the included json parser), Volodymyr Bilonenko [cph] (Is the author of the included delaunator triangulation), State Key Laboratory of Remote Sensing Science, Institute of Remote Sensing Science and Engineering, Beijing Normal University [cph] (Is the copyright holder of the included CSF), Authors of Eigen [cph] (Authorship and copyright in included Eigen library as detailed in inst/COPYRIGHTS), Marius Muja [cph] (Is an author of the included nanoflann library), David G. Lowe [cph] (Is an author of the included nanoflann library), Jose L. Blanco [cph] (Is an author of the included nanoflann library), Heinich Porro [cph] (Is the original author of the included incremental delaunay library)",
       "Maintainer": "Jean-Romain Roussel <info@r-lidar.com>"
@@ -2052,11 +2055,11 @@
     },
     "rlas": {
       "Package": "rlas",
-      "Version": "1.9.5",
-      "Source": "GitHub",
+      "Version": "1.10.1",
+      "Source": "Repository",
       "Type": "Package",
       "Title": "Read and Write 'las' and 'laz' Binary File Formats Used for Remote Sensing Data",
-      "Authors@R": "c( person(\"Jean-Romain\", \"Roussel\", email = \"info@r-lidar.com\", role = c(\"aut\", \"cre\", \"cph\")), person(\"Florian\", \"De Boissieu\", email = \"\", role = c(\"aut\", \"ctb\"), comment = \"Enable the support of .lax file and extra byte attributes\"), person(\"Martin\", \"Isenburg\", email = \"\", role = \"cph\", comment = \"Is the author of the LASlib and LASzip libraries\"), person(\"David\", \"Auty\", email = \"\", role = c(\"ctb\"), comment = \"Reviewed the documentation\"), person(\"Pierrick\", \"Marie\", email = \"\", role = (\"ctb\"), comment = \"Helped to compile LASlib code in R\"), person(\"Tiago\", \"de Conto\", email = \"\", role = (\"ctb\"), comment = \"Implemented the -thin_with_voxel filter method\"))",
+      "Authors@R": "c( person(\"Jean-Romain\", \"Roussel\", email = \"info@r-lidar.com\", role = c(\"aut\", \"cre\", \"cph\")), person(\"Florian\", \"De Boissieu\", email = \"\", role = \"ctb\", comment = \"Enable the support of .lax file and extra byte attributes\"), person(\"Martin\", \"Isenburg\", email = \"\", role = \"cph\", comment = \"Is the author of the LASlib and LASzip libraries\"), person(\"rapidlasso GmbH\", \"\", email = \"\", role = \"cph\", comment = \"For COPC code written after Martin Isenburg passed away.\"), person(\"Alexey\", \"Grigoryev\", email = \"\", role = c(\"ctb\", \"cph\"), comment = \"Implemented remote access to file through gdal virtual file system in LASlib\"), person(\"David\", \"Auty\", email = \"\", role = c(\"ctb\"), comment = \"Reviewed the documentation\"), person(\"Pierrick\", \"Marie\", email = \"\", role = (\"ctb\"), comment = \"Helped to compile LASlib code in R\"), person(\"Tiago\", \"de Conto\", email = \"\", role = (\"ctb\"), comment = \"Implemented the -thin_with_voxel filter method\"))",
       "Description": "Read and write 'las' and 'laz' binary file formats. The LAS file format is a public file format for the interchange of 3-dimensional point cloud data between data users. The LAS specifications are approved by the American Society for Photogrammetry and Remote Sensing <https://community.asprs.org/leadership-restricted/leadership-content/public-documents/standards>. The LAZ file format is an open and lossless compression scheme for binary LAS format versions 1.0 to 1.4 <https://laszip.org/>.",
       "URL": "https://github.com/r-lidar/rlas",
       "BugReports": "https://github.com/r-lidar/rlas/issues",
@@ -2069,25 +2072,19 @@
         "data.table",
         "utils"
       ],
-      "RoxygenNote": "7.3.3",
       "LinkingTo": [
         "Rcpp"
       ],
-      "SystemRequirements": "C++17, GDAL (>= 2.2.3), GEOS (>= 3.4.0), PROJ (>= 4.9.3), sqlite3, GNU make",
+      "SystemRequirements": "C++17, GDAL (>= 2.2.3), GNU make",
       "Suggests": [
         "tinytest"
       ],
       "Encoding": "UTF-8",
-      "RemoteType": "github",
-      "RemoteHost": "api.github.com",
-      "RemoteRepo": "rlas",
-      "RemoteUsername": "r-lidar",
-      "RemotePkgRef": "r-lidar/rlas",
-      "RemoteRef": "HEAD",
-      "RemoteSha": "82cbba42f158d1dfc91efda3207923260a052564",
+      "Config/roxygen2/version": "8.1.1",
       "NeedsCompilation": "yes",
-      "Author": "Jean-Romain Roussel [aut, cre, cph], Florian De Boissieu [aut, ctb] (Enable the support of .lax file and extra byte attributes), Martin Isenburg [cph] (Is the author of the LASlib and LASzip libraries), David Auty [ctb] (Reviewed the documentation), Pierrick Marie [ctb] (Helped to compile LASlib code in R), Tiago de Conto [ctb] (Implemented the -thin_with_voxel filter method)",
-      "Maintainer": "Jean-Romain Roussel <info@r-lidar.com>"
+      "Author": "Jean-Romain Roussel [aut, cre, cph], Florian De Boissieu [ctb] (Enable the support of .lax file and extra byte attributes), Martin Isenburg [cph] (Is the author of the LASlib and LASzip libraries), rapidlasso GmbH [cph] (For COPC code written after Martin Isenburg passed away.), Alexey Grigoryev [ctb, cph] (Implemented remote access to file through gdal virtual file system in LASlib), David Auty [ctb] (Reviewed the documentation), Pierrick Marie [ctb] (Helped to compile LASlib code in R), Tiago de Conto [ctb] (Implemented the -thin_with_voxel filter method)",
+      "Maintainer": "Jean-Romain Roussel <info@r-lidar.com>",
+      "Repository": "RSPM"
     },
     "rmarkdown": {
       "Package": "rmarkdown",
