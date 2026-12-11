@@ -1184,7 +1184,7 @@
     },
     "lasR": {
       "Package": "lasR",
-      "Version": "0.21.0",
+      "Version": "0.22.0",
       "Source": "Repository",
       "Repository": "r-lidar",
       "Type": "Package",
